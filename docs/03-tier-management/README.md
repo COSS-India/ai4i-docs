@@ -24,17 +24,17 @@ A tier is a named set of usage limits. Each institution is assigned one tier, wh
 
 | Page | Purpose |
 |---|---|
-| [Create a tier](create-a-tier.md) | Define the quota and rate limit, and activate the tier |
-| [Edit a tier](edit-a-tier.md) | Update the details, rate limit or quota |
-| [Tier status](tier-status.md) | Activate, deactivate or delete a tier |
+| [Create a tier](01-create-a-tier.md) | Define the quota and rate limit, and activate the tier |
+| [Edit a tier](02-edit-a-tier.md) | Update the details, rate limit or quota |
+| [Tier status](03-tier-status.md) | Activate, deactivate or delete a tier |
 
-## Tier list
+## Screen reference
 
 ![Tier Management. A list of tiers with their status, task types, number of services and institutions, and actions.](../assets/screen-tier-list.svg)
 
 *Illustrative screen with sample data.*
 
-| # | Action | Description |
+| # | Element | Description |
 |---|---|---|
 | 1 | **Edit** | Updates the details, rate limit or quota |
 | 2 | **Deactivate** | Deactivates an active tier |
@@ -49,4 +49,4 @@ When the quota for a task type is exhausted, only requests for that task type ar
 
 ---
 
-← [Model status](../02-model-management/model-status.md) &nbsp;|&nbsp; [Create a tier](create-a-tier.md) →
+← [Model status](../02-model-management/04-model-status.md) &nbsp;|&nbsp; [Create a tier](01-create-a-tier.md) →

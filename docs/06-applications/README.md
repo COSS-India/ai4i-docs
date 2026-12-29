@@ -19,11 +19,11 @@ The total allocation to applications cannot exceed 100% of the institution's bud
 
 | Page | Purpose |
 |---|---|
-| [Create an application](create-an-application.md) | Create an application and allocate its budget |
-| [Edit an application](edit-an-application.md) | Update the details or budget allocation |
-| [Service fallback](service-fallback.md) | Maintain availability when a service is unavailable |
+| [Create an application](01-create-an-application.md) | Create an application and allocate its budget |
+| [Edit an application](02-edit-an-application.md) | Update the details or budget allocation |
+| [Service fallback](03-service-fallback.md) | Maintain availability when a service is unavailable |
 
-## Application list
+## Screen reference
 
 ![The Applications tab shows how many applications there are, how much of the budget is allocated and available, and a list of applications with actions.](../assets/screen-applications.svg)
 
@@ -37,7 +37,7 @@ The total allocation to applications cannot exceed 100% of the institution's bud
 | **Active API keys** | Keys that are not revoked and not expired |
 | **Bulk Update Budgets** | Changes the budgets of several applications |
 
-| # | Action | Description |
+| # | Element | Description |
 |---|---|---|
 | 1 | Edit icon | Updates the name, description or domain |
 | 2 | **Edit budget** icon | Updates the budget allocation |
@@ -50,8 +50,8 @@ Search by name or domain. Select an application to view its details, budget, act
 ## Key points
 
 - The Adopter Admin manages the adopter's own applications under *default organisation*.
-- An application cannot be deleted. To stop an application, [revoke its API keys](../07-api-key-management/revoke-an-api-key.md), then reduce its budget with the **Edit budget** icon.
+- An application cannot be deleted. To stop an application, [revoke its API keys](../07-api-key-management/05-revoke-an-api-key.md), then reduce its budget with the **Edit budget** icon.
 
 ---
 
-← [Audit logs](../05-multi-tenancy/audit-logs.md) &nbsp;|&nbsp; [Create an application](create-an-application.md) →
+← [Audit logs](../05-multi-tenancy/07-audit-logs.md) &nbsp;|&nbsp; [Create an application](01-create-an-application.md) →
